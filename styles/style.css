@@ -8,9 +8,9 @@
 body {
     max-width: 1440px;
     margin: 0 auto;
+    background-color: aliceblue;
    
 }
-
 /* style for navbar */
 h1{
     font-size: 24px;
@@ -195,4 +195,51 @@ nav a:hover {
     color: white;
     font-size: 24px;
     font-weight: bold;
+}
+footer {
+   
+    background-color: #b6c50d15;
+    height: auto;
+    padding: 150px;
+    margin: 25px 0 25px 0;
+}
+
+#upper-footer-section {
+    margin-bottom: 50px;
+    display: flex;
+    justify-content: space-between;
+}
+
+#footer-social-icons {
+  display: flex;
+  align-items: center;
+}
+
+#footer-social-icons img {
+    width: 40px;
+    height: 40px;
+    margin-right: 20px;
+}
+
+#horizontal-line {
+  border-top: 1px solid #cfcfcf;
+}
+
+#footer-nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 5px;
+  margin-top: 50px;
+}
+
+#footer-nav div {
+  width: 20%;
+  display: flex;
+  flex-direction: column;
+  row-gap: 15px;
+}
+
+#footer-nav div a {
+  text-decoration: none;
+  color: black;
 }
