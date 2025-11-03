@@ -1,0 +1,60 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Quicksand", serif;
+}
+
+body {
+    max-width: 1440px;
+    margin: 0 auto;
+   
+}
+
+/* style for navbar */
+h1{
+    font-size: 24px;
+    font-weight: 700;
+    color: #333333;
+    padding: 20px 0;
+}
+header {
+    width: 1440px;
+    margin: 0 auto;
+}
+.navbar {
+    padding: 20px 0px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin: 0 auto;
+}
+nav a {
+    font-weight: bold;
+    font-size: 20px;
+    text-decoration: none;
+    margin: 20px;
+}
+nav a:hover {
+    color: #FF5733;
+}
+.btn {
+    height: 50px;
+    width: 197px;
+    color: white;
+    font-weight: 600;
+    font-size: 20px;
+    background-color: orange;
+    border-radius: 12px;
+    border: none;
+}
+.btn:hover {
+    background-color: darkorange;
+}
+.orange {
+    color: orange;
+}   
+.skyblue {
+    color: #4119d1;
+}
+
