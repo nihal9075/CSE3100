@@ -5,23 +5,23 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My API Store</title>
     <link rel="stylesheet" href="styles/style.css">
-    <link rel="stylesheet" href="styles/style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
 </head>
 <body>
     <header>
         <div class="navbar">
             <nav>
-             <a href="#" class="orange">Home</a>
-             <a href="#" class="skyblue">About</a>
-             <a href="#" style="color:#0dd3e1">Facilities</a>
-            <a href="#">Contact</a>   
-        </nav>
-        <button class="btn">Sign Up</button>
+                <a href="#" class="orange">Home</a>
+                <a href="#" class="skyblue">About</a>
+                <a href="#" style="color:#0dd3e1">Facilities</a>
+                <a href="#">Contact</a>
+            </nav>
+            <button class="btn">Sign Up</button>
         </div>
-    </header> 
+    </header>
     <main>
         <section class="section-01">
             <div class="content">
@@ -33,26 +33,22 @@
         </section>
         <section class="section-02">
             <div>
-                <img src="assets/cover-image.png" alt="cover-image">   
+                <img src="assets/cover-image.png" alt="cover-image">
             </div>
         </section>
         <section>
             <div class="section-03">
-                
                 <h2>Search Your Phone</h2>
-
                 <div id="search-container">
-                <div id="search-bar">
-                    <i style="margin-right: 10px" class="fa fa-solid fa-magnifying-glass" aria-hidden="true"></i>
-                    <input type="text" name="search" id="search-input-field" placeholder="Search Your Phone">
+                    <div id="search-bar">
+                        <i style="margin-right: 10px" class="fa fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+                        <input type="text" name="search" id="search-input-field" placeholder="Search Your Phone">
+                    </div>
+                    <div id="search-button">
+                        <button onclick="handleSearch(false)" class="btn">Search</button>
+                    </div>
                 </div>
-
-                <div id="search-button">
-                    <button onclick="handleSearch()" class="btn">Search</button>
-                </div>
-                </div>
-            </div>  
-
+            </div>
         </section>
         <section>
             <div class="cards">
@@ -63,7 +59,7 @@
                     <a href="#" class="skyblue">Read More</a>
                 </div>
                 <div class="card" id="card02">
-                   <img src="assets/iphone-img.png" alt="">
+                <img src="assets/iphone-img.png" alt="">
                     <h3>Iphone 13 Pro Max</h3>
                     <p>1 Year Official Warranty Support  Except  USA Variant </p>
                     <a href="#" class="orange">Read More</a>
@@ -80,68 +76,86 @@
                 <button>></button>
             </div>
         </section>
+
+        <section>
+            <div id="card-container-section" class="cards">
+                </div>
+
+            <div id="loading-spinner" class="hidden" style="text-align: center; margin: 40px; font-size: 1.8em;">
+                Loading...
+            </div>
+
+            <div id="showAllBtn" class="hidden" style="text-align: center; margin-top: 20px;">
+                <button onclick="handleShowAll()" class="btn">Show All</button>
+            </div>
+        </section>
+
         <section>
             <div class="section-05">
             </div>
-
         </section>
-        
-    </main>  
-     <footer>
-      <!-- upper footer section -->
-      <section id="upper-footer-section">
-        <div>
-          <h2 style="font-size: 45px; margin-bottom: 10px">My API Store</h2>
-          <p style="color: #706f6f; font-size: 18px; font-weight: 600">
-            Learn How to use API Store
-          </p>
-        </div>
 
-        <div id="footer-social-icons">
-          <a href=""><img src="assets/fb.png" alt=""></a>
-         <a href=""><img src="assets/google+.png" alt=""></a>
-         <a href=""><img src="assets/twitter.png" alt=""></a>
-         <a href=""><img src="assets/dribble.png" alt=""></a>
+    </main>
 
-          <button class="btn">Join Premium</button>
+    <div id="myModal" class="modal">
+        <div class="modal-content">
+            <span id="closeBtn" class="close">&times;</span>
+            <div id="show-detail-container">
+            </div>
         </div>
-      </section>
+    </div>
 
-      <!-- horizontal line -->
-      <section id="horizontal-line"></section>
+    <footer>
+        <section id="upper-footer-section">
+            <div>
+                <h2 style="font-size: 45px; margin-bottom: 10px">My API Store</h2>
+                <p style="color: #706f6f; font-size: 18px; font-weight: 600">
+                    Learn How to use API Store
+                </p>
+            </div>
+            <div id="footer-social-icons">
+                <a href=""><img src="assets/fb.png" alt=""></a>
+                <a href=""><img src="assets/google+.png" alt=""></a>
+                <a href=""><img src="assets/twitter.png" alt=""></a>
+                <a href=""><img src="assets/dribble.png" alt=""></a>
+                <button class="btn">Join Premium</button>
+            </div>
+        </section>
 
-      <!-- footer links (bottom) -->
-      <section id="footer-nav">
-        <div>
-          <a href=""><span>Products</span></a>
-          <a href=""><span>Browse Jobs</span></a>
-          <a href=""><span>Remote Jobs</span></a>
-          <a href=""><span>Company Jobs</span></a>
-          <a href=""><span>Startup Jobs</span></a>
-        </div>
-        <div>
-          <a href=""><span>Products</span></a>
-          <a href=""><span>Browse Jobs</span></a>
-          <a href=""><span>Remote Jobs</span></a>
-          <a href=""><span>Company Jobs</span></a>
-          <a href=""><span>Startup Jobs</span></a>
-        </div>
-        <div style="text-align: left">
-          <a href=""><span>Products</span></a>
-          <a href=""><span>Browse Jobs</span></a>
-          <a href=""><span>Remote Jobs</span></a>
-          <a href=""><span>Company Jobs</span></a>
-          <a href=""><span>Startup Jobs</span></a>
-        </div>
-        <div style="text-align: right">
-          <a href=""><span>Products</span></a>
-          <a href=""><span>Browse Jobs</span></a>
-          <a href=""><span>Remote Jobs</span></a>
-          <a href=""><span>Company Jobs</span></a>
-          <a href=""><span>Startup Jobs</span></a>
-        </div>
-      </section>
+        <section id="horizontal-line"></section>
+
+        <section id="footer-nav">
+            <div>
+                <a href=""><span>Products</span></a>
+                <a href=""><span>Browse Jobs</span></a>
+                <a href=""><span>Remote Jobs</span></a>
+                <a href=""><span>Company Jobs</span></a>
+                <a href=""><span>Startup Jobs</span></a>
+            </div>
+            <div>
+                <a href=""><span>Products</span></a>
+                <a href=""><span>Browse Jobs</span></a>
+                <a href=""><span>Remote Jobs</span></a>
+                <a href=""><span>Company Jobs</span></a>
+                <a href=""><span>Startup Jobs</span></a>
+            </div>
+            <div style="text-align: left">
+                <a href=""><span>Products</span></a>
+                <a href=""><span>Browse Jobs</span></a>
+                <a href=""><span>Remote Jobs</span></a>
+                <a href=""><span>Company Jobs</span></a>
+                <a href=""><span>Startup Jobs</span></a>
+            </div>
+            <div style="text-align: right">
+                <a href=""><span>Products</span></a>
+                <a href=""><span>Browse Jobs</span></a>
+                <a href=""><span>Remote Jobs</span></a>
+                <a href=""><span>Company Jobs</span></a>
+                <a href=""><span>Startup Jobs</span></a>
+            </div>
+        </section>
     </footer>
-    
+
+    <script src="script.js"></script>
 </body>
 </html>

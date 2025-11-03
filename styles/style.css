@@ -5,11 +5,11 @@
     font-family: "Quicksand", serif;
 }
 
+
 body {
     max-width: 1440px;
     margin: 0 auto;
     background-color: aliceblue;
-   
 }
 /* style for navbar */
 h1{
@@ -47,13 +47,14 @@ nav a:hover {
     background-color: orange;
     border-radius: 12px;
     border: none;
+    cursor: pointer; /* Added cursor pointer */
 }
 .btn:hover {
     background-color: darkorange;
 }
 .orange {
     color: orange;
-}   
+}
 .skyblue {
     color: #4119d1;
 }
@@ -64,7 +65,6 @@ nav a:hover {
 }
 .content{
     text-align: center;
-    
 }
 .content p {
     width: 60%;
@@ -72,104 +72,118 @@ nav a:hover {
     color: #706f6f;
     font-size: 18px;
     text-align: center;
-    margin-bottom: 25px; 
+    margin-bottom: 25px;
 }
 .content h1 {
     font-size: 30px;
     font-weight: 800;
-    text-shadow: 2px 2px 8px #b17575; 
-    margin-bottom: 20px;  
+    text-shadow: 2px 2px 8px #b17575;
+    margin-bottom: 20px;
 }
 .content h2 {
     font-size: 55px;
     font-weight: 800;
-    text-shadow: 2px 2px 8px #b17575; 
-    margin-bottom: 20px;  
+    text-shadow: 2px 2px 8px #b17575;
+    margin-bottom: 20px;
 }
 .section-02 {
-  width: 70%;
-  margin: 50px auto;
-  display: flex;
-  justify-content: center;
+    width: 70%;
+    margin: 50px auto;
+    display: flex;
+    justify-content: center;
 }
 
 .section-02 > img {
-  width: 100%;
+    width: 100%;
 }
 .section-03 h2 {
-  text-align: center;
-  font-size: 36px;
-  font-weight: 700;
-  margin-bottom: 20px;
-   
-    
+    text-align: center;
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 20px;
 }
 #search-container {
-  margin: 0 auto;
-  padding: 10px;
-  width: 50%;
-  display: flex;
-  border: 2px solid black;
-  border-radius: 8px;
-  background-color: beige;
+    margin: 0 auto;
+    padding: 10px;
+    width: 50%;
+    display: flex;
+    border: 2px solid black;
+    border-radius: 8px;
+    background-color: beige;
 }
 
 #search-bar {
-  width: 70%;
+    width: 70%;
+    display: flex; /* Added flex to align icon and input */
+    align-items: center; /* Vertically center icon and input */
 }
 
 #search-bar > input[type="text"] {
-  padding: 15px;
-  border: 0;
-  width: 50%;
-  background-color: beige;
-  outline: none;
+    padding: 15px;
+    border: 0;
+    width: 100%; /* Changed to 100% to fill its container */
+    background-color: beige;
+    outline: none;
+    font-size: 1em; /* Added font size */
 }
 
 #search-button {
-  width: 30%;
-  display: flex;
-  justify-content: flex-end;
+    width: 30%;
+    display: flex;
+    justify-content: flex-end;
 }
 
 .cards {
-    display: flex;
+    display: grid; /* Changed to grid for responsiveness */
+    grid-template-columns: repeat(3, 1fr); /* 3 columns */
     gap: 28px;
     margin: 80px 0 20px 0;
+    padding: 0 20px; /* Added some padding */
 }
 
 .card {
-    padding: 55px 40px;
+    padding: 35px 30px; /* Adjusted padding */
     text-align: center;
     border-radius: 18.86px;
     box-shadow: inset 0px 0px 28.3px 0.94px rgba(0, 0, 0, 0.05);
+    display: flex; /* Added flex for alignment */
+    flex-direction: column; /* Align items in a column */
+    justify-content: space-between; /* Space out content */
+    background-color: white; /* Added default bg */
 }
 
+/* Card content styling */
+.card img {
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 15px;
+}
 .card h3 {
     color: rgb(32, 32, 32);
     font-size: 24.52px;
     font-weight: 700;
     line-height: 30.65px;
-    margin: 32px 0;
+    margin: 15px 0; /* Adjusted margin */
 }
 
 .card p {
     color: rgb(128, 128, 128);
     font-size: 15.09px;
     font-weight: 500;
-    line-height: 28.3px;
-    margin-bottom: 38px;
+    line-height: 24px; /* Adjusted line height */
+    margin-bottom: 25px; /* Adjusted margin */
+    flex-grow: 1; /* Allow p to grow */
 }
+
+/* Specific card backgrounds */
 #card01 {
     border: 0.94px solid rgb(222, 245, 255);
     background: linear-gradient(180.00deg, rgb(222, 245, 255), rgba(255, 255, 255, 0) 40%), rgb(255, 255, 255);
 }
-
 #card02 {
     border: 0.94px solid rgb(255, 244, 220);
     background: linear-gradient(180.00deg, rgb(255, 244, 220), rgba(255, 255, 255, 0) 40%), rgb(255, 255, 255);
 }
-
 #card03 {
     border: 0.94px solid rgb(242, 232, 255);
     background: linear-gradient(180.00deg, rgb(238, 225, 255), rgba(255, 255, 255, 0) 40%), rgb(255, 255, 255);
@@ -180,12 +194,13 @@ nav a:hover {
     font-weight: bold;
     font-size: 15px;
 }
+
+/* This class is from your original HTML, you can remove it if not needed */
 .np-slide {
     display: flex;
     justify-content: center;
     gap: 10px;
 }
-
 .np-slide button {
     background-color: orange;
     height: 60px;
@@ -196,11 +211,11 @@ nav a:hover {
     font-size: 24px;
     font-weight: bold;
 }
+
 footer {
-   
     background-color: #b6c50d15;
     height: auto;
-    padding: 150px;
+    padding: 100px; /* Adjusted padding */
     margin: 25px 0 25px 0;
 }
 
@@ -208,38 +223,121 @@ footer {
     margin-bottom: 50px;
     display: flex;
     justify-content: space-between;
+    align-items: center; /* Vertically align items */
+    flex-wrap: wrap; /* Allow wrapping on small screens */
+    gap: 20px; /* Add gap for wrapping */
 }
 
 #footer-social-icons {
-  display: flex;
-  align-items: center;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap; /* Allow wrapping */
+    gap: 10px; /* Add gap for wrapping */
 }
 
 #footer-social-icons img {
     width: 40px;
     height: 40px;
-    margin-right: 20px;
+    margin-right: 10px; /* Adjusted margin */
 }
 
 #horizontal-line {
-  border-top: 1px solid #cfcfcf;
+    border-top: 1px solid #cfcfcf;
 }
 
 #footer-nav {
-  display: flex;
-  justify-content: space-between;
-  padding: 5px;
-  margin-top: 50px;
+    display: flex;
+    justify-content: space-between;
+    padding: 5px;
+    margin-top: 50px;
+    flex-wrap: wrap; /* Allow wrapping */
+    gap: 20px; /* Add gap */
 }
 
 #footer-nav div {
-  width: 20%;
-  display: flex;
-  flex-direction: column;
-  row-gap: 15px;
+    min-width: 150px; /* Minimum width for columns */
+    display: flex;
+    flex-direction: column;
+    row-gap: 15px;
 }
 
 #footer-nav div a {
-  text-decoration: none;
-  color: black;
+    text-decoration: none;
+    color: black;
+}
+
+/* --------------------------
+MODAL STYLES (Added)
+--------------------------
+*/
+.modal {
+    display: none; /* Hidden by default */
+    position: fixed; /* Stay in place */
+    z-index: 1000; /* Sit on top */
+    left: 0;
+    top: 0;
+    width: 100%; /* Full width */
+    height: 100%; /* Full height */
+    overflow: auto; /* Enable scroll if needed */
+    background-color: rgb(0,0,0); /* Fallback color */
+    background-color: rgba(0,0,0,0.4); /* Black w/ opacity */
+}
+
+/* Modal Content/Box */
+.modal-content {
+    background-color: #fefefe;
+    margin: 10% auto; /* 10% from the top and centered */
+    padding: 30px;
+    border: 1px solid #888;
+    width: 80%;
+    max-width: 500px; /* Max width */
+    border-radius: 12px;
+    position: relative;
+    box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2),0 6px 20px 0 rgba(0,0,0,0.19);
+}
+
+/* The Close Button */
+.close {
+    color: #aaa;
+    position: absolute;
+    top: 10px;
+    right: 25px;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.close:hover,
+.close:focus {
+    color: black;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+/* Modal styles for the phone details */
+#show-detail-container {
+    text-align: center;
+}
+#modal-image-container {
+    margin-bottom: 20px;
+}
+#modal-image-container img {
+    max-width: 80%;
+    height: auto;
+}
+#modal-item-name {
+    font-size: 1.8em;
+    font-weight: 700;
+    margin-bottom: 15px;
+    color: #333;
+}
+.modal-item-description {
+    font-size: 1em;
+    color: #555;
+    margin-bottom: 10px;
+    text-align: left;
+    line-height: 1.6;
+}
+.modal-item-description span {
+    font-weight: 700;
+    color: #000;
 }
